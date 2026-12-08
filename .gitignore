@@ -156,6 +156,7 @@ activemq-data/
 env/
 venv/
 ENV/
+newenv/
 env.bak/
 venv.bak/
 
